@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#071827">
   <meta name="description" content="Pusat panduan pengguna EduVis Smart Broadcast: siaran, jadwal sekolah, Kiosk, perangkat, dan pengaturan.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><rect width=%2264%22 height=%2264%22 rx=%2216%22 fill=%22%2378e2bd%22/><text x=%2232%22 y=%2244%22 text-anchor=%22middle%22 font-family=%22Arial%22 font-size=%2236%22 font-weight=%22700%22 fill=%22%2306252b%22>E</text></svg>">
   <title>Panduan EduVis Smart Broadcast</title>
   <style>
     :root {
@@ -48,6 +49,8 @@
       width: min(1120px, calc(100% - 40px));
       margin-inline: auto;
     }
+
+    img, svg { max-width: 100%; }
 
     .topbar {
       position: sticky;
@@ -115,6 +118,8 @@
       gap: 48px;
       padding-block: 74px 64px;
     }
+
+    .hero > * { min-width: 0; }
 
     .eyebrow {
       display: inline-flex;
@@ -278,6 +283,8 @@
       background: linear-gradient(150deg, rgba(255,255,255,.055), rgba(255,255,255,.018));
     }
 
+    .feature, .doc-primary, .doc-secondary, .diagram { min-width: 0; }
+
     .feature-icon {
       display: grid;
       width: 42px;
@@ -394,11 +401,16 @@
       .docs { grid-template-columns: 1fr; }
     }
 
+    @media (min-width: 561px) and (max-width: 700px) {
+      .topbar-inner { gap: 12px; }
+      .nav { gap: 12px; }
+      .flow { grid-template-columns: 1fr; }
+    }
+
     @media (max-width: 560px) {
       .wrap { width: min(100% - 28px, 1120px); }
       .topbar-inner { min-height: 62px; }
-      .nav { gap: 13px; font-size: 12px; }
-      .nav a:first-child { display: none; }
+      .nav { gap: 12px; font-size: 12px; }
       .brand { font-size: 14px; }
       .brand-mark { width: 34px; height: 34px; }
       .hero { padding-block: 39px 43px; }
@@ -407,6 +419,18 @@
       .grid-3, .flow { grid-template-columns: 1fr; }
       .feature { min-height: auto; }
       .section { padding-block: 42px; }
+    }
+
+    @media (max-width: 420px) {
+      .nav { display: none; }
+      h1 { font-size: clamp(36px, 11vw, 44px); }
+      .hero { gap: 28px; }
+      .visual-caption { align-items: flex-start; flex-direction: column; }
+      .meta-row { display: grid; gap: 7px; }
+      .actions { gap: 9px; }
+      .section-head h2 { font-size: 29px; }
+      .doc-primary, .doc-secondary { padding: 20px; }
+      .footer-inner { align-items: flex-start; flex-direction: column; }
     }
 
     @media (prefers-reduced-motion: reduce) {
