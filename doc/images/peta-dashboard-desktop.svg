@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="760" viewBox="0 0 1400 760" role="img" aria-labelledby="title desc">
+  <title id="title">Peta dashboard desktop EduVis</title>
+  <desc id="desc">Diagram navigasi desktop tervalidasi dengan toolbar, status siaran, sidebar, ringkasan, dan panel operasional. Tombol Kiosk membuka pengaturannya.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#091226"/><stop offset="1" stop-color="#162544"/></linearGradient>
+    <style>
+      text{font-family:Arial,sans-serif;fill:#e8eef9}.top{font-size:19px;font-weight:700}.nav{font-size:15px;fill:#cfdbef}.small{font-size:13px;fill:#a8b8d0}.strong{font-size:18px;font-weight:700}.metric{font-size:24px;font-weight:700}
+      .frame{fill:#0c1425;stroke:#465675;stroke-width:2}.bar{fill:#121d34;stroke:#32425e}.card{fill:#121f37;stroke:#384c6e;stroke-width:1.5}
+    </style>
+  </defs>
+  <rect width="1400" height="760" rx="24" fill="url(#bg)"/>
+  <text x="48" y="48" class="top">Peta antarmuka desktop · bukan screenshot</text>
+  <text x="48" y="74" class="small">Peta menu desktop, bukan screenshot. Tombol Kiosk membuka pengaturan tampilan Kiosk.</text>
+  <rect x="38" y="104" width="1324" height="610" rx="16" class="frame"/>
+  <rect x="38" y="104" width="1324" height="68" rx="16" fill="#0b1323"/>
+  <text x="64" y="145" class="top">EduVis · Smart Broadcast</text>
+  <rect x="480" y="121" width="430" height="34" rx="10" fill="#17243e"/><text x="500" y="144" class="small">Cari fitur atau aplikasi…  ⌘K</text>
+  <rect x="1000" y="121" width="120" height="34" rx="17" fill="#12648a"/><text x="1026" y="144" class="nav">Bicara</text>
+  <rect x="1132" y="121" width="104" height="34" rx="17" fill="#17243e"/><text x="1155" y="144" class="nav">Kiosk</text>
+  <rect x="1248" y="121" width="90" height="34" rx="17" fill="#17243e"/><text x="1260" y="144" class="nav">Pengaturan</text>
+  <rect x="38" y="172" width="1324" height="56" class="bar"/>
+  <text x="62" y="206" class="nav">Jam / WIB</text><text x="208" y="206" class="nav">Bel berikutnya</text><text x="435" y="206" class="nav">Siaga</text>
+  <text x="560" y="206" class="nav">Stop</text><text x="670" y="206" class="nav">Volume lokal</text><text x="850" y="206" class="nav">Cast</text><text x="1000" y="206" class="nav">Disk</text><text x="1192" y="206" class="nav">Darurat</text>
+  <rect x="38" y="228" width="268" height="486" fill="#0b1427" stroke="#2d3b55"/>
+  <text x="66" y="267" class="small">WORKSPACE</text><text x="66" y="299" class="nav">Ringkasan</text><text x="66" y="331" class="nav">Siaran Hari Ini</text><text x="66" y="363" class="nav">Instalasi &amp; Bootstrap</text><text x="66" y="395" class="nav">Aplikasi · Web Terminal</text>
+  <text x="66" y="443" class="small">MONITOR &amp; KAMERA</text><text x="66" y="472" class="nav">Live Screen</text><text x="66" y="498" class="nav">CCTV Wall · Kamera Live (HLS)</text><text x="66" y="524" class="nav">Antrean · Task Manager</text>
+  <text x="66" y="566" class="small">SMART HOME &amp; AUDIO</text><text x="66" y="592" class="nav">Cast &amp; Suara</text><text x="66" y="618" class="nav">Jadwal &amp; Otomasi</text><text x="66" y="644" class="nav">Media Player · Cast Online</text><text x="66" y="680" class="small">Pendidikan · Jam Pelajaran &amp; Bel</text><text x="66" y="700" class="small">Sistem · Layar, Clipboard, Pengaturan</text>
+  <rect x="330" y="252" width="1000" height="124" rx="18" fill="#123a39" stroke="#276b5c" stroke-width="2"/>
+  <text x="368" y="296" class="small">PUSAT KENDALI EDUVIS</text><text x="368" y="337" class="strong">Ruang kendali siaran</text>  <text x="368" y="362" class="small">Status host · jaringan · Live Kamera · Ambil Screenshot</text>
+  <rect x="330" y="396" width="1000" height="111" rx="18" class="card"/>
+  <text x="360" y="430" class="strong">Ringkasan Hari Ini</text>
+  <rect x="360" y="448" width="218" height="43" rx="10" fill="#1b2b47"/><text x="378" y="476" class="small">Siaran hari ini</text>
+  <rect x="592" y="448" width="218" height="43" rx="10" fill="#1b2b47"/><text x="610" y="476" class="small">Agenda terjadwal</text>
+  <rect x="824" y="448" width="218" height="43" rx="10" fill="#1b2b47"/><text x="842" y="476" class="small">Pustaka audio</text>
+  <rect x="1056" y="448" width="244" height="43" rx="10" fill="#1b2b47"/><text x="1074" y="476" class="small">Host &amp; ruang disk</text>
+  <rect x="330" y="527" width="490" height="155" rx="18" class="card"/>
+  <text x="358" y="565" class="strong">Agenda berikutnya</text><text x="358" y="597" class="small">Waktu · nama · naskah · target</text><text x="358" y="632" class="small">Periksa jadwal sebelum siaran</text>
+  <rect x="840" y="527" width="490" height="155" rx="18" class="card"/>
+  <text x="868" y="565" class="strong">Aktivitas terbaru / status perangkat</text><text x="868" y="597" class="small">Pantau log siaran dan konektivitas</text><text x="868" y="632" class="small">Tombol pintas ke fitur yang sering dipakai</text>
+  <text x="355" y="740" class="small">Footer: host online · disk · kamera · Command Palette · sidebar</text>
+</svg>
